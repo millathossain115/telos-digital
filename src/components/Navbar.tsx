@@ -28,33 +28,9 @@ export function Navbar() {
 
   return (
     <header className="fixed top-0 left-0 right-0 z-50">
-      {/* Top Bar: Compact Phone on Mobile, Full Coordinates on Tablet/Desktop */}
-      <div className="w-full bg-[#141210] border-b border-[#2C2622] text-[#FAF7F2]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 sm:py-2 flex items-center justify-between text-xs font-mono tracking-tight">
-          {/* Mobile View: Narrow single-line phone quick-dial */}
-          <div className="flex sm:hidden items-center justify-between w-full">
-            <span className="inline-flex items-center gap-1.5 text-white/70 text-xs">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-              <span>Direct:</span>
-            </span>
-            <div className="flex items-center gap-2 text-xs">
-              <Phone className="w-3 h-3 text-amber-400 shrink-0" />
-              <a
-                href="tel:+8801618257217"
-                className="text-white hover:text-amber-400 font-semibold tracking-tight transition-colors"
-              >
-                +880 1618-257217
-              </a>
-              <span className="text-white/30 font-normal">/</span>
-              <a
-                href="tel:+8801610108851"
-                className="text-white hover:text-amber-400 font-semibold tracking-tight transition-colors"
-              >
-                108851
-              </a>
-            </div>
-          </div>
-
+      {/* Top Bar: Studio Coordinates on Tablet/Desktop (Hidden on Mobile) */}
+      <div className="hidden sm:block w-full bg-[#141210] border-b border-[#2C2622] text-[#FAF7F2]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between text-xs font-mono tracking-tight">
           {/* Desktop/Tablet View (sm+): Full Studio Status & Coordinates */}
           <div className="hidden sm:flex items-center gap-3 text-neutral-300">
             <span className="inline-flex items-center gap-2 text-white">
