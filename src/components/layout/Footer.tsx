@@ -4,8 +4,8 @@ import React, { useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { Mail, MapPin, Phone, Calendar, ArrowRight, MessageSquare } from "lucide-react";
-import { useCalendly } from "@/components/CalendlyProvider";
-import { CopyEmailButton } from "@/components/CopyEmailButton";
+import { useCalendly } from "@/components/layout/CalendlyProvider";
+import { CopyEmailButton } from "@/components/shared/CopyEmailButton";
 
 function InteractiveFooterTitle() {
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });

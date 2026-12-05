@@ -1,13 +1,13 @@
 "use client";
 
 import { useState, useRef } from "react";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { ConversionCtaBanner } from "@/components/ConversionCtaBanner";
-import { WorkProjectCard } from "@/components/WorkProjectCard";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { ConversionCtaBanner } from "@/components/shared/ConversionCtaBanner";
+import { WorkProjectCard } from "@/components/work/WorkProjectCard";
 import { workProjects as ALL_PROJECTS } from "@/data/workProjects";
 import { motion, useMotionValue, useSpring } from "framer-motion";
-import { ArrowUpRight, Code2, Cpu, ExternalLink, Layers, Sparkles, Terminal } from "lucide-react";
+import { ArrowUpRight, Cpu, Layers, Sparkles, Terminal } from "lucide-react";
 import Link from "next/link";
 
 export default function WorkPage() {

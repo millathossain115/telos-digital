@@ -22,10 +22,10 @@ const cardVariants: Variants = {
 
 interface ProcessPhaseCardProps {
   phase: ProcessPhase;
-  index: number;
+  index?: number;
 }
 
-export function ProcessPhaseCard({ phase, index }: ProcessPhaseCardProps) {
+export function ProcessPhaseCard({ phase }: ProcessPhaseCardProps) {
   const IconComponent = ICON_MAP[phase.icon as keyof typeof ICON_MAP] || Compass;
 
   return (

@@ -66,10 +66,11 @@ export async function POST(req: Request) {
     }
 
     return NextResponse.json({ success: true, id: data?.id });
-  } catch (err: any) {
+  } catch (err: unknown) {
     console.error("[Contact API Exception]:", err);
+    const message = err instanceof Error ? err.message : "Failed to deliver message.";
     return NextResponse.json(
-      { error: err?.message || "Failed to deliver message." },
+      { error: message },
       { status: 500 }
     );
   }

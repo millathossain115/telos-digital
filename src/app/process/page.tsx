@@ -1,9 +1,9 @@
 "use client";
 
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { ConversionCtaBanner } from "@/components/ConversionCtaBanner";
-import { ProcessPhaseCard } from "@/components/ProcessPhaseCard";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { ConversionCtaBanner } from "@/components/shared/ConversionCtaBanner";
+import { ProcessPhaseCard } from "@/components/process/ProcessPhaseCard";
 import { processPhases as PHASES } from "@/data/processPhases";
 import { collaborationRules as COLLABORATION_RULES } from "@/data/collaborationRules";
 import { ShieldCheck, Zap, GitBranch } from "lucide-react";

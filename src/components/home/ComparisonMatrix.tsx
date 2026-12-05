@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useRef } from "react";
-import { Check, X, ArrowRight, ShieldCheck, Zap, Award } from "lucide-react";
+import { Check, X, ArrowRight, Zap, Award } from "lucide-react";
 import { motion, useMotionValue, useSpring, type Variants } from "framer-motion";
 import Link from "next/link";
 

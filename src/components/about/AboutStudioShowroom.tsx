@@ -1,5 +1,5 @@
 import { Terminal, Globe2, MapPin, Mail, Phone } from "lucide-react";
-import { CopyEmailButton } from "@/components/CopyEmailButton";
+import { CopyEmailButton } from "@/components/shared/CopyEmailButton";
 import { siteConfig } from "@/data/siteConfig";
 
 export function AboutStudioShowroom() {

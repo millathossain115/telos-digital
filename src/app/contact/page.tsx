@@ -1,9 +1,9 @@
 "use client";
 
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { ContactCoordinates } from "@/components/ContactCoordinates";
-import { ProjectIntakeForm } from "@/components/ProjectIntakeForm";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { ContactCoordinates } from "@/components/contact/ContactCoordinates";
+import { ProjectIntakeForm } from "@/components/contact/ProjectIntakeForm";
 import { motion, type Variants } from "framer-motion";
 
 const containerVariants: Variants = {

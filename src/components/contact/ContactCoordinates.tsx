@@ -1,7 +1,7 @@
 "use client";
 
-import { useCalendly } from "@/components/CalendlyProvider";
-import { CopyEmailButton } from "@/components/CopyEmailButton";
+import { useCalendly } from "@/components/layout/CalendlyProvider";
+import { CopyEmailButton } from "@/components/shared/CopyEmailButton";
 import { siteConfig } from "@/data/siteConfig";
 import { ArrowRight, Calendar, Clock, Mail, MapPin } from "lucide-react";
 

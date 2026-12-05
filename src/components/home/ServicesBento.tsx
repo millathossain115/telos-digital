@@ -6,18 +6,19 @@ import { motion, type Variants } from "framer-motion";
 import {
   ArrowUpRight,
   ArrowRight,
-  Sparkles,
-  ShieldCheck,
   Zap,
   Check,
   CheckCircle2,
   Smartphone,
   LayoutGrid,
-  Layers,
-  Database,
-  Globe,
-  TrendingUp,
 } from "lucide-react";
+import { homeServices as SERVICES_DATA, type HomeServiceItem } from "@/data/homeServices";
+
+const SERVICE_ICON_MAP = {
+  zap: Zap,
+  smartphone: Smartphone,
+  layoutGrid: LayoutGrid,
+} as const;
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },
@@ -42,70 +43,10 @@ const cardVariants: Variants = {
   },
 };
 
-interface ServiceItem {
-  id: string;
-  tag: string;
-  badge: string;
-  icon: typeof Zap;
-  title: string;
-  description: string;
-  deliverables: string[];
-  techStack: string[];
-  ctaText: string;
-}
-
-const SERVICES_DATA: ServiceItem[] = [
-  {
-    id: "web-apps",
-    tag: "01",
-    badge: "Web & SaaS",
-    icon: Zap,
-    title: "Web Platforms & SaaS",
-    description: "Fast Next.js portals, dashboards, and automated Stripe billing built for concurrency.",
-    deliverables: [
-      "Sub-second page speeds & 99+ Score",
-      "Stripe billing, invoices & auth",
-      "Real-time admin metrics & telemetry",
-    ],
-    techStack: ["Next.js", "TypeScript", "PostgreSQL", "Tailwind"],
-    ctaText: "Build Web App",
-  },
-  {
-    id: "mobile-apps",
-    tag: "02",
-    badge: "iOS & Android",
-    icon: Smartphone,
-    title: "iOS & Android Apps",
-    description: "Single-codebase mobile apps launched on App Store and Google Play with smooth gestures.",
-    deliverables: [
-      "Dual App Store & Google Play launch",
-      "FaceID / Biometric authentication",
-      "Offline sync & push notification triggers",
-    ],
-    techStack: ["React Native", "Expo", "SQLite", "Nativewind"],
-    ctaText: "Build Mobile App",
-  },
-  {
-    id: "ui-ux",
-    tag: "03",
-    badge: "Design Systems",
-    icon: LayoutGrid,
-    title: "UI/UX & Design Systems",
-    description: "Atomic Figma components and fluid tokens mapped 1:1 with production Tailwind code.",
-    deliverables: [
-      "Production-ready Figma UI component kit",
-      "Fluid typography & 8pt token library",
-      "Clean interactive responsive prototypes",
-    ],
-    techStack: ["Figma", "Design Tokens", "Tailwind", "Framer Motion"],
-    ctaText: "Design Audit",
-  },
-];
-
-function ThematicCard({ service }: { service: ServiceItem }) {
+function ThematicCard({ service }: { service: HomeServiceItem }) {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
   const [isHovered, setIsHovered] = useState(false);
-  const Icon = service.icon;
+  const Icon = SERVICE_ICON_MAP[service.icon];
 
   function handleMouseMove(e: React.MouseEvent<HTMLDivElement>) {
     const rect = e.currentTarget.getBoundingClientRect();

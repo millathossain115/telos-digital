@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { ArrowLeft, Home, Terminal, RefreshCw } from "lucide-react";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { ArrowLeft, Home, Terminal } from "lucide-react";
 
 export default function NotFound() {
   return (

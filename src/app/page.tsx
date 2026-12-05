@@ -1,27 +1,27 @@
 import dynamic from "next/dynamic";
-import { Navbar } from "@/components/Navbar";
-import { Hero } from "@/components/Hero";
-import { ServicesBento } from "@/components/ServicesBento";
-import { ConversionCtaBanner } from "@/components/ConversionCtaBanner";
-import { Footer } from "@/components/Footer";
-import { LandingInquiryModal } from "@/components/LandingInquiryModal";
+import { Navbar } from "@/components/layout/Navbar";
+import { Hero } from "@/components/home/Hero";
+import { ServicesBento } from "@/components/home/ServicesBento";
+import { ConversionCtaBanner } from "@/components/shared/ConversionCtaBanner";
+import { Footer } from "@/components/layout/Footer";
+import { LandingInquiryModal } from "@/components/home/LandingInquiryModal";
 
 const ComparisonMatrix = dynamic(
-  () => import("@/components/ComparisonMatrix").then((mod) => mod.ComparisonMatrix),
+  () => import("@/components/home/ComparisonMatrix").then((mod) => mod.ComparisonMatrix),
   {
     loading: () => <div className="py-24" />,
   }
 );
 
 const ProcessSection = dynamic(
-  () => import("@/components/ProcessSection").then((mod) => mod.ProcessSection),
+  () => import("@/components/home/ProcessSection").then((mod) => mod.ProcessSection),
   {
     loading: () => <div className="py-24" />,
   }
 );
 
 const FaqSection = dynamic(
-  () => import("@/components/FaqSection").then((mod) => mod.FaqSection),
+  () => import("@/components/home/FaqSection").then((mod) => mod.FaqSection),
   {
     loading: () => <div className="py-24" />,
   }

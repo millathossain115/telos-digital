@@ -4,7 +4,7 @@ import React, { useState, useRef } from "react";
 import Link from "next/link";
 import { ArrowRight, Calendar, CheckCircle2, ShieldCheck, Clock, FileCode } from "lucide-react";
 import { motion, useMotionValue, useSpring, type Variants } from "framer-motion";
-import { useCalendly } from "@/components/CalendlyProvider";
+import { useCalendly } from "@/components/layout/CalendlyProvider";
 
 const bannerVariants: Variants = {
   hidden: { opacity: 0, y: 24 },

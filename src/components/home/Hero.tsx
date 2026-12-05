@@ -3,7 +3,7 @@
 import { useState, useEffect, useRef } from "react";
 import { motion, type Variants } from "framer-motion";
 import Link from "next/link";
-import { HeroShowcase, type HeroSlideId } from "@/components/HeroShowcase";
+import { HeroShowcase, type HeroSlideId } from "@/components/home/HeroShowcase";
 
 const DESKTOP_STAGE_WIDTH = 1280;
 const DESKTOP_STAGE_HEIGHT = 548;

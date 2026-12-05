@@ -1,10 +1,10 @@
 "use client";
 
-import { ConversionCtaBanner } from "@/components/ConversionCtaBanner";
-import { EngagementModelsSection } from "@/components/EngagementModelsSection";
-import { Footer } from "@/components/Footer";
-import { Navbar } from "@/components/Navbar";
-import { ServiceModuleCard } from "@/components/ServiceModuleCard";
+import { ConversionCtaBanner } from "@/components/shared/ConversionCtaBanner";
+import { EngagementModelsSection } from "@/components/services/EngagementModelsSection";
+import { Footer } from "@/components/layout/Footer";
+import { Navbar } from "@/components/layout/Navbar";
+import { ServiceModuleCard } from "@/components/services/ServiceModuleCard";
 import { servicesData } from "@/data/servicesData";
 import { motion, type Variants } from "framer-motion";
 import { ArrowRight, Database, Server, Smartphone } from "lucide-react";

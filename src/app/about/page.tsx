@@ -1,12 +1,12 @@
 "use client";
 
-import { Navbar } from "@/components/Navbar";
-import { Footer } from "@/components/Footer";
-import { ConversionCtaBanner } from "@/components/ConversionCtaBanner";
-import { AboutPrincipleCard } from "@/components/AboutPrincipleCard";
-import { AboutStandards } from "@/components/AboutStandards";
-import { AboutComparisonSection } from "@/components/AboutComparisonSection";
-import { AboutStudioShowroom } from "@/components/AboutStudioShowroom";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { ConversionCtaBanner } from "@/components/shared/ConversionCtaBanner";
+import { AboutPrincipleCard } from "@/components/about/AboutPrincipleCard";
+import { AboutStandards } from "@/components/about/AboutStandards";
+import { AboutComparisonSection } from "@/components/about/AboutComparisonSection";
+import { AboutStudioShowroom } from "@/components/about/AboutStudioShowroom";
 import { aboutData } from "@/data/aboutData";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";

@@ -69,7 +69,6 @@ export function LandingInquiryModal() {
   };
 
   const currentSlide = SLIDES[currentIndex];
-  const IconComponent = currentSlide.icon;
 
   return (
     <AnimatePresence>

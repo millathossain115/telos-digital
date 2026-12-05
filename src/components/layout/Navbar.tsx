@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Mail, MapPin, Phone } from "lucide-react";
-import { CopyEmailButton } from "@/components/CopyEmailButton";
+import { CopyEmailButton } from "@/components/shared/CopyEmailButton";
 
 const NAV_LINKS = [
   { label: "Services", href: "/services" },
