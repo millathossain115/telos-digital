@@ -1,4 +1,6 @@
-{
+import type { ServicesData } from "@/types/services";
+
+export const servicesData: ServicesData = {
   "modules": [
     {
       "id": "web-saas",
@@ -7,7 +9,14 @@
       "subtitle": "Enterprise-grade web systems engineered for scale, concurrency, and security.",
       "description": "We design and build complete cloud architectures from the schema layer to server-driven interfaces. Every platform is built for resilience under traffic spikes, multi-tenant data isolation, and low-latency interaction.",
       "metric": "< 80ms P95 API Latency",
-      "techStack": ["Next.js 16", "TypeScript", "Tailwind CSS", "PostgreSQL", "Redis", "AWS / Vercel"],
+      "techStack": [
+        "Next.js 16",
+        "TypeScript",
+        "Tailwind CSS",
+        "PostgreSQL",
+        "Redis",
+        "AWS / Vercel"
+      ],
       "reverse": false,
       "capabilities": [
         {
@@ -44,7 +53,13 @@
       "subtitle": "Hardware-accelerated mobile apps for iOS and Android from a single shared TypeScript core.",
       "description": "We avoid sluggish web-wrappers. We build high-performance mobile apps using React Native and Expo with native platform modules, offline-first SQLite sync, and buttery-smooth 60fps gestures.",
       "metric": "120Hz ProMotion Native Feel",
-      "techStack": ["React Native", "Expo 52", "Hermes Bytecode", "SQLite", "EAS Build"],
+      "techStack": [
+        "React Native",
+        "Expo 52",
+        "Hermes Bytecode",
+        "SQLite",
+        "EAS Build"
+      ],
       "reverse": true,
       "capabilities": [
         {
@@ -81,7 +96,13 @@
       "subtitle": "Precision interface systems designed to bridge product vision and production code.",
       "description": "Design without technical grounding leads to broken implementations. We design in tight coordination with engineering constraints, delivering tokenized design systems, WCAG 2.1 AA accessibility, and click-through prototypes.",
       "metric": "100% Token-to-Code Parity",
-      "techStack": ["Figma Enterprise", "Radix Primitives", "Tailwind CSS", "Storybook", "WCAG 2.1"],
+      "techStack": [
+        "Figma Enterprise",
+        "Radix Primitives",
+        "Tailwind CSS",
+        "Storybook",
+        "WCAG 2.1"
+      ],
       "reverse": false,
       "capabilities": [
         {
@@ -113,7 +134,14 @@
       "subtitle": "6-week fixed-scope delivery designed for pre-seed and seed stage startups.",
       "description": "Speed is oxygen for early ventures. The MVP Accelerator eliminates scope creep and engineering paralysis. We lock a clear specification, ship working builds every 14 days, and launch a production product ready for real paying users.",
       "metric": "Fixed 6-Week Turnaround",
-      "techStack": ["Next.js", "TypeScript", "Supabase / PostgreSQL", "Stripe", "PostHog", "Resend"],
+      "techStack": [
+        "Next.js",
+        "TypeScript",
+        "Supabase / PostgreSQL",
+        "Stripe",
+        "PostHog",
+        "Resend"
+      ],
       "reverse": true,
       "capabilities": [
         {
@@ -173,4 +201,4 @@
       "highlight": true
     }
   ]
-}
+};

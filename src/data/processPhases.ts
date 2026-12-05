@@ -1,4 +1,6 @@
-[
+import type { ProcessPhase } from "@/types/process";
+
+export const processPhases: ProcessPhase[] = [
   {
     "id": "phase-01",
     "step": "PHASE 01",
@@ -17,7 +19,12 @@
       "Async Loom reviews of entity models",
       "Blueprint sign-off"
     ],
-    "tooling": ["Figma", "dbdiagram.io", "Notion", "GitHub"]
+    "tooling": [
+      "Figma",
+      "dbdiagram.io",
+      "Notion",
+      "GitHub"
+    ]
   },
   {
     "id": "phase-02",
@@ -37,7 +44,11 @@
       "Direct Figma comment reviews",
       "Stakeholder prototype run"
     ],
-    "tooling": ["Figma", "Radix UI", "Tailwind CSS"]
+    "tooling": [
+      "Figma",
+      "Radix UI",
+      "Tailwind CSS"
+    ]
   },
   {
     "id": "phase-03",
@@ -57,7 +68,12 @@
       "Direct engineer Slack/Discord channel",
       "Branch preview URLs on demand"
     ],
-    "tooling": ["Next.js", "TypeScript", "Playwright", "GitHub Actions"]
+    "tooling": [
+      "Next.js",
+      "TypeScript",
+      "Playwright",
+      "GitHub Actions"
+    ]
   },
   {
     "id": "phase-04",
@@ -78,6 +94,11 @@
       "Live release monitoring",
       "Team handoff & walkthrough"
     ],
-    "tooling": ["AWS", "Terraform", "Cloudflare", "Sentry"]
+    "tooling": [
+      "AWS",
+      "Terraform",
+      "Cloudflare",
+      "Sentry"
+    ]
   }
-]
+];

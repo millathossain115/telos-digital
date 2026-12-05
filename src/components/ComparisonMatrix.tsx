@@ -34,10 +34,8 @@ const cardVariants: Variants = {
   },
 };
 
-import comparisonDataJson from "@/data/comparisonData.json";
-import type { ComparisonData, ComparisonCardData } from "@/types/comparison";
-
-const comparisonData: ComparisonData = comparisonDataJson as ComparisonData;
+import { comparisonData } from "@/data/comparisonData";
+import type { ComparisonCardData } from "@/types/comparison";
 
 export function ComparisonMatrix() {
   const sectionRef = useRef<HTMLElement>(null);

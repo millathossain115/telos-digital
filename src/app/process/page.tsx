@@ -4,14 +4,10 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ConversionCtaBanner } from "@/components/ConversionCtaBanner";
 import { ProcessPhaseCard } from "@/components/ProcessPhaseCard";
-import processPhasesData from "@/data/processPhases.json";
-import collaborationRulesData from "@/data/collaborationRules.json";
-import type { ProcessPhase, CollaborationRule } from "@/types/process";
+import { processPhases as PHASES } from "@/data/processPhases";
+import { collaborationRules as COLLABORATION_RULES } from "@/data/collaborationRules";
 import { ShieldCheck, Zap, GitBranch } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
-
-const PHASES: ProcessPhase[] = processPhasesData as ProcessPhase[];
-const COLLABORATION_RULES: CollaborationRule[] = collaborationRulesData as CollaborationRule[];
 
 const RULE_ICON_MAP = {
   zap: Zap,

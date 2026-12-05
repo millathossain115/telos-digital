@@ -7,13 +7,10 @@ import { AboutPrincipleCard } from "@/components/AboutPrincipleCard";
 import { AboutStandards } from "@/components/AboutStandards";
 import { AboutComparisonSection } from "@/components/AboutComparisonSection";
 import { AboutStudioShowroom } from "@/components/AboutStudioShowroom";
-import aboutDataJson from "@/data/aboutData.json";
-import type { AboutData } from "@/types/about";
+import { aboutData } from "@/data/aboutData";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { motion, type Variants } from "framer-motion";
-
-const aboutData: AboutData = aboutDataJson as AboutData;
 
 const heroVariants: Variants = {
   hidden: { opacity: 0, y: 24 },

@@ -6,12 +6,9 @@ import { Footer } from "@/components/Footer";
 import { ConversionCtaBanner } from "@/components/ConversionCtaBanner";
 import { ServiceModuleCard } from "@/components/ServiceModuleCard";
 import { EngagementModelsSection } from "@/components/EngagementModelsSection";
-import servicesDataJson from "@/data/servicesData.json";
-import type { ServicesData } from "@/types/services";
+import { servicesData } from "@/data/servicesData";
 import { ArrowRight, Activity, Server, Smartphone, Database, CheckCircle2, ShieldCheck, Zap } from "lucide-react";
 import { motion, type Variants } from "framer-motion";
-
-const servicesData: ServicesData = servicesDataJson as ServicesData;
 
 const heroVariants: Variants = {
   hidden: { opacity: 0, y: 24 },

@@ -1,4 +1,10 @@
-[
+export interface FaqItem {
+  id: string;
+  q: string;
+  a: string;
+}
+
+export const faqs: FaqItem[] = [
   {
     "id": "mvp-timeline",
     "q": "How long does a production MVP typically take to build?",
@@ -24,4 +30,4 @@
     "q": "Can you take over and refactor an existing legacy codebase?",
     "a": "Yes. We start with a 5-day Architectural Audit to evaluate security vulnerabilities, technical debt, and test coverage before recommending whether an incremental strangler refactor or dedicated rewrite is most capital-efficient."
   }
-]
+];

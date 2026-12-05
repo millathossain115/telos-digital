@@ -1,4 +1,6 @@
-[
+import type { WorkProject } from "@/types/work";
+
+export const workProjects: WorkProject[] = [
   {
     "id": "teloscart",
     "title": "Telos Cart — Next-Gen Digital & Retail E-Commerce Ecosystem",
@@ -13,13 +15,37 @@
     "liveUrl": "https://www.teloscart.website/",
     "image": "/assets/images/teloscart_mockup.jpg",
     "metrics": [
-      { "label": "District Coverage", "value": "64 Districts" },
-      { "label": "Catalog Speed", "value": "<140ms" },
-      { "label": "Mobile PageScore", "value": "99/100" },
-      { "label": "Product Architecture", "value": "In-House" }
+      {
+        "label": "District Coverage",
+        "value": "64 Districts"
+      },
+      {
+        "label": "Catalog Speed",
+        "value": "<140ms"
+      },
+      {
+        "label": "Mobile PageScore",
+        "value": "99/100"
+      },
+      {
+        "label": "Product Architecture",
+        "value": "In-House"
+      }
     ],
-    "techStack": ["Next.js", "React", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel Edge"],
-    "deliverables": ["Flagship Web Platform", "Nationwide COD Funnel", "Interactive Category Navigation", "Dynamic Cart & Wishlist"],
+    "techStack": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Vercel Edge"
+    ],
+    "deliverables": [
+      "Flagship Web Platform",
+      "Nationwide COD Funnel",
+      "Interactive Category Navigation",
+      "Dynamic Cart & Wishlist"
+    ],
     "status": "Live Production",
     "inHouseProduct": true
   },
@@ -37,13 +63,37 @@
     "liveUrl": "https://www.hawkeri.com/",
     "image": "/assets/images/hawkeri_mockup.jpg",
     "metrics": [
-      { "label": "Search Latency", "value": "<120ms" },
-      { "label": "SKU Concurrency", "value": "50k+ Live" },
-      { "label": "Checkout Drop-off", "value": "-38%" },
-      { "label": "Mobile PageScore", "value": "98/100" }
+      {
+        "label": "Search Latency",
+        "value": "<120ms"
+      },
+      {
+        "label": "SKU Concurrency",
+        "value": "50k+ Live"
+      },
+      {
+        "label": "Checkout Drop-off",
+        "value": "-38%"
+      },
+      {
+        "label": "Mobile PageScore",
+        "value": "98/100"
+      }
     ],
-    "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "Node.js", "Redis", "PostgreSQL"],
-    "deliverables": ["Storefront Web App", "Vendor Portal", "Order Dispatch Pipeline", "Courier API Sync"],
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Node.js",
+      "Redis",
+      "PostgreSQL"
+    ],
+    "deliverables": [
+      "Storefront Web App",
+      "Vendor Portal",
+      "Order Dispatch Pipeline",
+      "Courier API Sync"
+    ],
     "status": "Live Production"
   },
   {
@@ -60,13 +110,37 @@
     "liveUrl": "https://www.andgatebos.com/",
     "image": "/assets/images/andgatebos_mockup.jpg",
     "metrics": [
-      { "label": "Active Stores", "value": "100+" },
-      { "label": "Sales Processed", "value": "৳1M+" },
-      { "label": "Offline Resilience", "value": "100%" },
-      { "label": "Uptime SLA", "value": "99.9%" }
+      {
+        "label": "Active Stores",
+        "value": "100+"
+      },
+      {
+        "label": "Sales Processed",
+        "value": "৳1M+"
+      },
+      {
+        "label": "Offline Resilience",
+        "value": "100%"
+      },
+      {
+        "label": "Uptime SLA",
+        "value": "99.9%"
+      }
     ],
-    "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "IndexedDB", "Node.js", "PostgreSQL"],
-    "deliverables": ["Cloud POS Terminal", "Inventory & Stock Transfer", "Owner BI Dashboard", "MFS Payment Reconciliation"],
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "IndexedDB",
+      "Node.js",
+      "PostgreSQL"
+    ],
+    "deliverables": [
+      "Cloud POS Terminal",
+      "Inventory & Stock Transfer",
+      "Owner BI Dashboard",
+      "MFS Payment Reconciliation"
+    ],
     "status": "Live Production"
   },
   {
@@ -83,13 +157,36 @@
     "liveUrl": "https://adskill-consultancy-web.vercel.app/",
     "image": "/assets/images/adskill_mockup.jpg",
     "metrics": [
-      { "label": "Visas Approved", "value": "2.5k+" },
-      { "label": "Success Rate", "value": "98%" },
-      { "label": "Happy Clients", "value": "5,000+" },
-      { "label": "Consult Intake Rate", "value": "+140%" }
+      {
+        "label": "Visas Approved",
+        "value": "2.5k+"
+      },
+      {
+        "label": "Success Rate",
+        "value": "98%"
+      },
+      {
+        "label": "Happy Clients",
+        "value": "5,000+"
+      },
+      {
+        "label": "Consult Intake Rate",
+        "value": "+140%"
+      }
     ],
-    "techStack": ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Vercel Edge"],
-    "deliverables": ["Consultancy Web App", "Intake Pipeline Engine", "Case Tracking UI", "Appointment Integration"],
+    "techStack": [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Vercel Edge"
+    ],
+    "deliverables": [
+      "Consultancy Web App",
+      "Intake Pipeline Engine",
+      "Case Tracking UI",
+      "Appointment Integration"
+    ],
     "status": "Live Production"
   },
   {
@@ -106,13 +203,36 @@
     "liveUrl": "https://artisane-client.vercel.app/",
     "image": "/assets/images/artisane_mockup.jpg",
     "metrics": [
-      { "label": "Session Duration", "value": "+210%" },
-      { "label": "Catalog Engagement", "value": "4.6 min" },
-      { "label": "Voucher Conversion", "value": "+34%" },
-      { "label": "Mobile Speed Score", "value": "99/100" }
+      {
+        "label": "Session Duration",
+        "value": "+210%"
+      },
+      {
+        "label": "Catalog Engagement",
+        "value": "4.6 min"
+      },
+      {
+        "label": "Voucher Conversion",
+        "value": "+34%"
+      },
+      {
+        "label": "Mobile Speed Score",
+        "value": "99/100"
+      }
     ],
-    "techStack": ["Next.js", "React", "Tailwind CSS", "Framer Motion", "Vercel"],
-    "deliverables": ["Handmade Marketplace UI", "Atelier Lookbook", "Voucher Deal Engine", "Category Navigation"],
+    "techStack": [
+      "Next.js",
+      "React",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Vercel"
+    ],
+    "deliverables": [
+      "Handmade Marketplace UI",
+      "Atelier Lookbook",
+      "Voucher Deal Engine",
+      "Category Navigation"
+    ],
     "status": "Live Production"
   }
-]
+];

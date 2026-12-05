@@ -1,4 +1,6 @@
-[
+import type { CollaborationRule } from "@/types/process";
+
+export const collaborationRules: CollaborationRule[] = [
   {
     "id": "direct-engineer-access",
     "title": "Direct Engineer Access",
@@ -17,4 +19,4 @@
     "desc": "100% ownership of repos, Figma assets, and schemas from day one.",
     "icon": "shieldCheck"
   }
-]
+];

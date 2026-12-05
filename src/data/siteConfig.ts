@@ -1,4 +1,4 @@
-{
+export const siteConfig = {
   "company": {
     "name": "Telos Digital",
     "legalName": "Telos Digital Inc.",
@@ -9,8 +9,14 @@
     "primaryEmail": "telosdigitalofficial@gmail.com",
     "recipientEmail": "telosdigitalofficial@gmail.com",
     "phones": [
-      { "display": "+880 1618-257217", "tel": "+8801618257217" },
-      { "display": "+880 1610-108851", "tel": "+8801610108851" }
+      {
+        "display": "+880 1618-257217",
+        "tel": "+8801618257217"
+      },
+      {
+        "display": "+880 1610-108851",
+        "tel": "+8801610108851"
+      }
     ],
     "address": {
       "street": "Madani Avenue",
@@ -22,9 +28,21 @@
     "cadence": "Bi-weekly staging demos with continuous Slack integration."
   },
   "navLinks": [
-    { "label": "Services", "href": "/services" },
-    { "label": "Work", "href": "/work" },
-    { "label": "Process", "href": "/process" },
-    { "label": "About", "href": "/about" }
+    {
+      "label": "Services",
+      "href": "/services"
+    },
+    {
+      "label": "Work",
+      "href": "/work"
+    },
+    {
+      "label": "Process",
+      "href": "/process"
+    },
+    {
+      "label": "About",
+      "href": "/about"
+    }
   ]
-}
+} as const;

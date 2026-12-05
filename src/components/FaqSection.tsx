@@ -9,15 +9,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
-import faqsData from "@/data/faqs.json";
-
-interface FaqItem {
-  id: string;
-  q: string;
-  a: string;
-}
-
-const FAQS: FaqItem[] = faqsData as FaqItem[];
+import { faqs as FAQS } from "@/data/faqs";
 
 const containerVariants: Variants = {
   hidden: { opacity: 0 },

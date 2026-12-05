@@ -2,7 +2,7 @@
 
 import { useCalendly } from "@/components/CalendlyProvider";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
-import siteConfig from "@/data/siteConfig.json";
+import { siteConfig } from "@/data/siteConfig";
 import { ArrowRight, Calendar, Clock, Mail, MapPin } from "lucide-react";
 
 export function ContactCoordinates() {

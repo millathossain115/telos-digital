@@ -5,13 +5,10 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { ConversionCtaBanner } from "@/components/ConversionCtaBanner";
 import { WorkProjectCard } from "@/components/WorkProjectCard";
-import workProjectsData from "@/data/workProjects.json";
-import type { WorkProject } from "@/types/work";
+import { workProjects as ALL_PROJECTS } from "@/data/workProjects";
 import { motion, useMotionValue, useSpring } from "framer-motion";
 import { ArrowUpRight, Code2, Cpu, ExternalLink, Layers, Sparkles, Terminal } from "lucide-react";
 import Link from "next/link";
-
-const ALL_PROJECTS = workProjectsData as WorkProject[];
 
 export default function WorkPage() {
   const workbenchRef = useRef<HTMLElement>(null);

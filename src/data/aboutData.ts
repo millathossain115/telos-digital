@@ -1,4 +1,6 @@
-{
+import type { AboutData } from "@/types/about";
+
+export const aboutData: AboutData = {
   "standards": [
     {
       "id": "model",
@@ -83,4 +85,4 @@
       "telos": "Strict TypeScript, automated CI/CD, and Playwright suites"
     }
   ]
-}
+};
