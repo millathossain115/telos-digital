@@ -51,9 +51,9 @@ export default function AboutPage() {
               <span>Agency Manifesto · Why We Exist</span>
             </div>
 
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight text-[#141312] leading-[1.08] text-balance">
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#141312] leading-[1.08] text-balance">
               Architectural discipline over{" "}
-              <span className="italic font-serif font-normal text-amber-700">
+              <span className="italic font-serif font-light text-amber-700 underline decoration-amber-500/40 decoration-wavy underline-offset-8">
                 commodity headcount
               </span>
               .
