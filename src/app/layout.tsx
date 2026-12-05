@@ -7,6 +7,7 @@ import {
 } from "./fonts";
 import { FloatingWhatsApp } from "@/components/FloatingWhatsApp";
 import { MobileBottomNav } from "@/components/MobileBottomNav";
+import { ScrollIndicator } from "@/components/ScrollIndicator";
 import { CalendlyProvider } from "@/components/CalendlyProvider";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
@@ -212,6 +213,7 @@ export default function RootLayout({
           {children}
           <FloatingWhatsApp />
           <MobileBottomNav />
+          <ScrollIndicator />
         </CalendlyProvider>
         <Analytics />
       </body>
