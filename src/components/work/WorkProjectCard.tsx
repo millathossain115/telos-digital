@@ -46,25 +46,25 @@ export function WorkProjectCard({ project, index }: WorkProjectCardProps) {
           className={`lg:col-span-7 flex flex-col justify-between ${isEven ? "lg:order-1" : "lg:order-2"}`}>
           {/* Metadata pill row */}
           <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <div className="flex items-center gap-2">
+            <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
               {project.inHouseProduct ? (
-                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold tracking-wider uppercase bg-amber-500 text-[#141210] shadow-[0_0_12px_rgba(245,158,11,0.3)]">
-                  <Sparkles className="w-3 h-3 fill-[#141210]" />
-                  IN-HOUSE
+                <span className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-[10px] font-mono font-bold tracking-wider uppercase bg-amber-500 text-[#141210] shadow-[0_0_12px_rgba(245,158,11,0.3)] whitespace-nowrap shrink-0">
+                  <Sparkles className="w-3 h-3 fill-[#141210] shrink-0" />
+                  <span>IN-HOUSE</span>
                 </span>
               ) : null}
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-mono font-medium tracking-wide uppercase bg-amber-500/10 text-amber-900 border border-amber-500/20">
-                <span className="w-1.5 h-1.5 rounded-full bg-amber-600 animate-pulse" />
-                {project.category}
+              <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] sm:text-[11px] font-mono font-medium tracking-wide uppercase bg-amber-500/10 text-amber-900 border border-amber-500/20 whitespace-nowrap">
+                <span className="w-1.5 h-1.5 rounded-full bg-amber-600 animate-pulse shrink-0" />
+                <span>{project.category}</span>
               </span>
-              <span className="text-[11px] font-mono text-[#141312]/50 font-semibold">
+              <span className="text-[11px] font-mono text-[#141312]/50 font-semibold whitespace-nowrap shrink-0">
                 / {project.year}
               </span>
             </div>
 
-            <span className="inline-flex items-center gap-1.5 text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-white/90 text-[#141312]/80 border border-[#E6DACD]">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              {project.status}
+            <span className="inline-flex items-center gap-1.5 text-[10px] font-mono font-semibold px-2 py-0.5 rounded-full bg-white/90 text-[#141312]/80 border border-[#E6DACD] whitespace-nowrap shrink-0">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0" />
+              <span>{project.status}</span>
             </span>
           </div>
 
