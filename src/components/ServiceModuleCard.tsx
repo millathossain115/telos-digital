@@ -1,54 +1,18 @@
 "use client";
 
-import React, { useState } from "react";
-import Link from "next/link";
-import {
-  Database,
-  Code2,
-  Globe,
-  Lock,
-  CreditCard,
-  Smartphone,
-  WifiOff,
-  Bell,
-  Rocket,
-  Layers,
-  Palette,
-  Terminal,
-  Calendar,
-  Zap,
-  ArrowRight,
-  Check,
-  Wifi,
-  Battery,
-  Shield,
-  Layout,
-  RefreshCw,
-  Monitor,
-  Flame,
-  ArrowUpRight,
-  Sliders,
-  CheckCircle2,
-} from "lucide-react";
-import { motion, type Variants } from "framer-motion";
 import type { ServiceModule } from "@/types/services";
-
-const CAPABILITY_ICON_MAP = {
-  database: Database,
-  code2: Code2,
-  globe: Globe,
-  lock: Lock,
-  creditCard: CreditCard,
-  smartphone: Smartphone,
-  wifiOff: WifiOff,
-  bell: Bell,
-  rocket: Rocket,
-  layers: Layers,
-  palette: Palette,
-  terminal: Terminal,
-  calendar: Calendar,
-  zap: Zap,
-};
+import { motion, type Variants } from "framer-motion";
+import {
+  ArrowRight,
+  Battery,
+  Check,
+  Lock,
+  RefreshCw,
+  Shield,
+  Wifi,
+} from "lucide-react";
+import Link from "next/link";
+import { useState } from "react";
 
 const moduleVariants: Variants = {
   hidden: { opacity: 0, y: 24 },
@@ -92,30 +56,55 @@ function LaptopMonitorMockup() {
           <div className="p-3 sm:p-4 space-y-3 bg-[#FAF8F5]">
             {/* Top Metric Cards Row */}
             <div className="grid grid-cols-3 gap-2">
-              <div className="p-2 rounded-lg bg-white border border-black/[0.05] shadow-2xs">
-                <span className="text-[8px] font-mono text-neutral-400 block uppercase">Realtime MRR</span>
-                <div className="h-3 w-12 bg-amber-500/25 rounded mt-1 animate-pulse" />
-                <span className="text-[8px] font-mono text-emerald-600 mt-1 block font-semibold">+32.4%</span>
+              <div className="p-2 rounded-lg bg-white border border-black/[0.05]">
+                <span className="text-[8px] font-mono text-neutral-400 block uppercase">
+                  Realtime MRR
+                </span>
+                <div className="text-[11px] font-mono font-semibold text-neutral-900 mt-0.5 tabular-nums">
+                  $48,200
+                </div>
+                <span className="text-[8px] font-mono text-emerald-600 mt-0.5 block font-medium">
+                  +32.4%
+                </span>
               </div>
-              <div className="p-2 rounded-lg bg-white border border-black/[0.05] shadow-2xs">
-                <span className="text-[8px] font-mono text-neutral-400 block uppercase">Active Tenants</span>
-                <div className="text-[11px] font-mono font-bold text-neutral-900 mt-0.5">14,280</div>
-                <span className="text-[8px] font-mono text-neutral-400">PostgreSQL Strict</span>
+              <div className="p-2 rounded-lg bg-white border border-black/[0.05]">
+                <span className="text-[8px] font-mono text-neutral-400 block uppercase">
+                  Active Tenants
+                </span>
+                <div className="text-[11px] font-mono font-semibold text-neutral-900 mt-0.5 tabular-nums">
+                  14,280
+                </div>
+                <span className="text-[8px] font-mono text-neutral-400">
+                  PostgreSQL Strict
+                </span>
               </div>
-              <div className="p-2 rounded-lg bg-white border border-black/[0.05] shadow-2xs">
-                <span className="text-[8px] font-mono text-neutral-400 block uppercase">Edge Sync</span>
-                <div className="text-[11px] font-mono font-bold text-emerald-600 mt-0.5">100% OK</div>
-                <span className="text-[8px] font-mono text-neutral-400">Zero Throttling</span>
+              <div className="p-2 rounded-lg bg-white border border-black/[0.05]">
+                <span className="text-[8px] font-mono text-neutral-400 block uppercase">
+                  Edge Sync
+                </span>
+                <div className="text-[11px] font-mono font-semibold text-emerald-600 mt-0.5">
+                  100% OK
+                </div>
+                <span className="text-[8px] font-mono text-neutral-400">
+                  Zero Throttling
+                </span>
               </div>
             </div>
 
             {/* Vector Telemetry Line Chart */}
-            <div className="p-2.5 rounded-xl bg-white border border-black/[0.05] shadow-2xs">
+            <div className="p-2.5 rounded-xl bg-white border border-black/[0.05]">
               <div className="flex items-center justify-between mb-1.5">
-                <span className="text-[9px] font-mono font-semibold text-neutral-600">Throughput Velocity</span>
-                <span className="text-[8px] font-mono text-amber-700 bg-amber-500/10 px-1.5 py-0.5 rounded font-bold">Live Stream</span>
+                <span className="text-[9px] font-mono font-medium text-neutral-600">
+                  Throughput Velocity
+                </span>
+                <span className="text-[8px] font-mono text-amber-800 bg-amber-500/10 px-1.5 py-0.5 rounded font-medium">
+                  Live Stream
+                </span>
               </div>
-              <svg className="w-full h-14 overflow-visible" viewBox="0 0 300 55" fill="none">
+              <svg
+                className="w-full h-14 overflow-visible"
+                viewBox="0 0 300 55"
+                fill="none">
                 <path
                   d="M0 42 C45 38, 75 48, 115 28 C155 8, 185 32, 225 15 C265 4, 285 10, 300 6"
                   stroke="#D97706"
@@ -128,12 +117,16 @@ function LaptopMonitorMockup() {
                   opacity="0.2"
                 />
                 <defs>
-                  <linearGradient id="laptopAmberGlow" x1="0" y1="0" x2="0" y2="1">
+                  <linearGradient
+                    id="laptopAmberGlow"
+                    x1="0"
+                    y1="0"
+                    x2="0"
+                    y2="1">
                     <stop offset="0%" stopColor="#D97706" />
                     <stop offset="100%" stopColor="#FFFFFF" />
                   </linearGradient>
                 </defs>
-                <circle cx="225" cy="15" r="3.5" fill="#D97706" className="animate-ping" />
                 <circle cx="225" cy="15" r="2.5" fill="#D97706" />
               </svg>
             </div>
@@ -160,7 +153,9 @@ function DualMobileMockup() {
         <div className="rounded-[24px] bg-white overflow-hidden border border-black/[0.05] flex flex-col min-h-[300px] shadow-2xs">
           {/* iOS Status + Dynamic Island */}
           <div className="px-3 pt-2 pb-1 flex items-center justify-between bg-[#FAF8F5] border-b border-black/[0.04]">
-            <span className="text-[8px] font-mono font-bold text-neutral-700">9:41</span>
+            <span className="text-[8px] font-mono font-bold text-neutral-700">
+              9:41
+            </span>
             <div className="w-9 h-2.5 bg-neutral-800 rounded-full" />
             <div className="flex items-center gap-0.5 text-neutral-600">
               <Wifi className="w-2 h-2" />
@@ -171,14 +166,20 @@ function DualMobileMockup() {
           {/* iOS App View */}
           <div className="p-2 space-y-2 flex-1">
             <div className="flex items-center justify-between">
-              <span className="text-[8px] font-mono font-bold text-amber-800">Apple iOS</span>
-              <span className="text-[7px] font-mono px-1 py-0.5 rounded bg-emerald-500/10 text-emerald-700 font-bold">120Hz</span>
+              <span className="text-[8px] font-mono font-bold text-amber-800">
+                Apple iOS
+              </span>
+              <span className="text-[7px] font-mono px-1 py-0.5 rounded bg-emerald-500/10 text-emerald-700 font-bold">
+                120Hz
+              </span>
             </div>
 
             {/* iOS Biometric / Apple Pay card */}
             <div className="p-2 rounded-xl bg-[#FAF8F5] border border-black/[0.04] space-y-1.5">
               <div className="flex items-center justify-between">
-                <span className="text-[8px] font-bold text-neutral-800">FaceID Lock</span>
+                <span className="text-[8px] font-bold text-neutral-800">
+                  FaceID Lock
+                </span>
                 <Shield className="w-2.5 h-2.5 text-amber-600" />
               </div>
               <div className="h-1.5 w-full bg-neutral-200 rounded" />
@@ -203,7 +204,9 @@ function DualMobileMockup() {
         <div className="rounded-[18px] bg-white overflow-hidden border border-black/[0.05] flex flex-col min-h-[300px] shadow-2xs">
           {/* Android Status Bar + Center Camera Punch */}
           <div className="px-3 pt-2 pb-1 flex items-center justify-between bg-[#FAF8F5] border-b border-black/[0.04]">
-            <span className="text-[8px] font-mono font-bold text-neutral-700">10:00</span>
+            <span className="text-[8px] font-mono font-bold text-neutral-700">
+              10:00
+            </span>
             <div className="w-2 h-2 rounded-full bg-neutral-700" />
             <div className="flex items-center gap-0.5 text-neutral-600">
               <Wifi className="w-2 h-2" />
@@ -214,14 +217,17 @@ function DualMobileMockup() {
           {/* Android App View */}
           <div className="p-2 space-y-2 flex-1">
             <div className="flex items-center justify-between">
-              <span className="text-[8px] font-mono font-bold text-neutral-800">Android</span>
+              <span className="text-[8px] font-mono font-bold text-neutral-800">
+                Android
+              </span>
               <button
                 type="button"
                 onClick={() => setOffline(!offline)}
                 className={`text-[7px] font-mono font-bold px-1.5 py-0.5 rounded cursor-pointer ${
-                  offline ? "bg-amber-500 text-white" : "bg-neutral-100 text-neutral-700"
-                }`}
-              >
+                  offline
+                    ? "bg-amber-500 text-white"
+                    : "bg-neutral-100 text-neutral-700"
+                }`}>
                 {offline ? "SQLite Off" : "Sync On"}
               </button>
             </div>
@@ -229,7 +235,9 @@ function DualMobileMockup() {
             {/* Android SQLite / Material Card */}
             <div className="p-2 rounded-xl bg-[#FAF8F5] border border-black/[0.04] space-y-1.5">
               <div className="flex items-center gap-1.5">
-                <div className={`w-1.5 h-1.5 rounded-full ${offline ? "bg-amber-500" : "bg-emerald-500"}`} />
+                <div
+                  className={`w-1.5 h-1.5 rounded-full ${offline ? "bg-amber-500" : "bg-emerald-500"}`}
+                />
                 <span className="text-[8px] font-bold text-neutral-800">
                   {offline ? "Local Cache" : "Hermes Engine"}
                 </span>
@@ -268,8 +276,12 @@ function DualResponsiveMockup() {
             <span className="w-2 h-2 rounded-full bg-amber-400" />
             <span className="w-2 h-2 rounded-full bg-emerald-400" />
           </div>
-          <span className="text-[9px] font-mono text-neutral-400">Desktop 1440px Canvas</span>
-          <span className="text-[9px] font-mono font-semibold text-amber-800 bg-amber-500/15 px-1.5 py-0.5 rounded">Figma Tokens</span>
+          <span className="text-[9px] font-mono text-neutral-400">
+            Desktop 1440px Canvas
+          </span>
+          <span className="text-[9px] font-mono font-semibold text-amber-800 bg-amber-500/15 px-1.5 py-0.5 rounded">
+            Figma Tokens
+          </span>
         </div>
 
         {/* Web Mock Grid */}
@@ -307,7 +319,9 @@ function DualResponsiveMockup() {
       <div className="absolute right-0 sm:right-6 -bottom-5 w-[140px] h-[260px] rounded-[30px] border border-[#D8C9B9] ring-1 ring-inset ring-white bg-[#FAF8F5] p-1.5 shadow-[0_16px_36px_rgba(35,28,24,0.12),0_2px_4px_rgba(0,0,0,0.02)] z-10 flex flex-col justify-between">
         {/* Notch / Dynamic Island */}
         <div className="flex items-center justify-between px-2 pt-1 pb-1">
-          <span className="text-[7px] font-mono font-bold text-neutral-600">9:41</span>
+          <span className="text-[7px] font-mono font-bold text-neutral-600">
+            9:41
+          </span>
           <div className="w-10 h-2 bg-neutral-300 rounded-full" />
           <div className="w-2.5 h-1.5 bg-neutral-300 rounded-xs" />
         </div>
@@ -347,28 +361,31 @@ function DualResponsiveMockup() {
 
 /* --- Module 04: Legacy System Shifting to Modern Architecture Mockup --- */
 function SystemMigrationMockup() {
-  const [phase, setPhase] = useState<"legacy" | "transition" | "modern">("transition");
+  const [phase, setPhase] = useState<"legacy" | "transition" | "modern">(
+    "transition",
+  );
 
   return (
-    <div className="w-full rounded-2xl bg-white/80 backdrop-blur-md border border-[#E6DACD] ring-1 ring-inset ring-white p-4 sm:p-5 shadow-[0_10px_30px_-6px_rgba(35,28,24,0.06)] relative overflow-hidden text-neutral-800">
+    <div className="w-full rounded-2xl bg-[#FAF8F5] border border-[#E6DACD] p-4 sm:p-5 relative overflow-hidden text-neutral-800">
       {/* Header with interactive state selector */}
       <div className="flex items-center justify-between pb-3 mb-3 border-b border-black/[0.06]">
         <div className="flex items-center gap-1.5">
-          <RefreshCw className="w-3.5 h-3.5 text-amber-700 animate-spin" style={{ animationDuration: "8s" }} />
-          <span className="text-[11px] font-mono font-bold text-neutral-800 uppercase tracking-wider">
+          <RefreshCw className="w-3.5 h-3.5 text-amber-700" />
+          <span className="text-xs font-mono font-semibold text-neutral-800">
             Architecture Migration
           </span>
         </div>
-        <div className="flex items-center gap-1 bg-[#FAF8F5] p-1 rounded-lg border border-black/[0.06] text-[9px] font-mono">
+        <div className="flex items-center gap-1 bg-white p-1 rounded-lg border border-black/[0.06] text-[9px] font-mono">
           {(["legacy", "transition", "modern"] as const).map((p) => (
             <button
               key={p}
               type="button"
               onClick={() => setPhase(p)}
-              className={`px-2 py-0.5 rounded uppercase font-bold transition-all cursor-pointer ${
-                phase === p ? "bg-[#141312] text-white" : "text-neutral-400 hover:text-neutral-800"
-              }`}
-            >
+              className={`px-2 py-0.5 rounded uppercase font-semibold transition-colors cursor-pointer ${
+                phase === p
+                  ? "bg-[#141312] text-white"
+                  : "text-neutral-500 hover:text-neutral-800"
+              }`}>
               {p}
             </button>
           ))}
@@ -377,53 +394,61 @@ function SystemMigrationMockup() {
 
       {/* Before / Migration / After Vector Representation */}
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 items-center">
-        {/* Left: Old Legacy System (Brittle, Monolith, Slow) */}
-        <div className={`p-3 rounded-2xl border transition-all ${
-          phase === "legacy" ? "border-rose-400 bg-rose-50/50 shadow-sm" : "border-black/[0.06] bg-[#FAF8F5] opacity-60"
-        }`}>
+        {/* Left: Old Legacy System */}
+        <div
+          className={`p-3 rounded-2xl border transition-colors ${
+            phase === "legacy"
+              ? "border-rose-400 bg-rose-50/50"
+              : "border-black/[0.06] bg-white opacity-65"
+          }`}>
           <div className="flex items-center justify-between mb-2">
-            <span className="text-[10px] font-mono font-bold text-neutral-500 uppercase">Legacy Monolith</span>
-            <span className="text-[9px] font-mono px-1.5 py-0.5 rounded bg-rose-500/15 text-rose-700 font-bold">
+            <span className="text-[10px] font-mono font-semibold text-neutral-600 uppercase">
+              Legacy Monolith
+            </span>
+            <span className="text-[9px] font-mono px-1.5 py-0.5 rounded bg-rose-500/15 text-rose-700 font-medium">
               Tech Debt
             </span>
           </div>
           <div className="space-y-1.5 text-[9px] font-mono text-neutral-600">
-            <div className="p-1.5 rounded bg-white border border-rose-200">
+            <div className="p-1.5 rounded bg-[#FAF8F5] border border-rose-200/80">
               ✖ 6–9 months slow release
             </div>
-            <div className="p-1.5 rounded bg-white border border-rose-200">
+            <div className="p-1.5 rounded bg-[#FAF8F5] border border-rose-200/80">
               ✖ Server bottlenecks &amp; timeouts
             </div>
-            <div className="p-1.5 rounded bg-white border border-rose-200">
+            <div className="p-1.5 rounded bg-[#FAF8F5] border border-rose-200/80">
               ✖ Brittle manual deployments
             </div>
           </div>
         </div>
 
-        {/* Right: Modern System (Fast Next.js, Edge, Typed, Fixed Sprints) */}
-        <div className={`p-3 rounded-2xl border transition-all ${
-          phase === "modern" || phase === "transition"
-            ? "border-amber-500/40 bg-gradient-to-br from-white to-amber-50/60 shadow-sm ring-1 ring-amber-500/20"
-            : "border-black/[0.06] bg-[#FAF8F5] opacity-60"
-        }`}>
+        {/* Right: Modern System */}
+        <div
+          className={`p-3 rounded-2xl border transition-colors ${
+            phase === "modern" || phase === "transition"
+              ? "border-amber-500/40 bg-gradient-to-br from-white to-amber-50/60"
+              : "border-black/[0.06] bg-white opacity-65"
+          }`}>
           <div className="flex items-center justify-between mb-2">
-            <span className="text-[10px] font-mono font-bold text-amber-950 uppercase">Telos Accelerator</span>
-            <span className="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-800 font-bold">
+            <span className="text-[10px] font-mono font-semibold text-amber-950 uppercase">
+              Telos Accelerator
+            </span>
+            <span className="text-[9px] font-mono px-1.5 py-0.5 rounded bg-emerald-500/15 text-emerald-800 font-medium">
               6-Week Launch
             </span>
           </div>
           <div className="space-y-1.5 text-[9px] font-mono text-neutral-800">
-            <div className="p-1.5 rounded bg-white border border-amber-500/20 flex items-center justify-between">
+            <div className="p-1.5 rounded bg-[#FAF8F5] border border-amber-500/20 flex items-center justify-between">
               <span>✔ Typed Next.js + Postgres</span>
-              <span className="text-emerald-700 font-bold">&lt;80ms</span>
+              <span className="text-emerald-700 font-semibold">&lt;80ms</span>
             </div>
-            <div className="p-1.5 rounded bg-white border border-amber-500/20 flex items-center justify-between">
+            <div className="p-1.5 rounded bg-[#FAF8F5] border border-amber-500/20 flex items-center justify-between">
               <span>✔ Automated CI/CD Staging</span>
-              <span className="text-amber-800 font-bold">14-Day</span>
+              <span className="text-amber-800 font-semibold">14-Day</span>
             </div>
-            <div className="p-1.5 rounded bg-white border border-amber-500/20 flex items-center justify-between">
+            <div className="p-1.5 rounded bg-[#FAF8F5] border border-amber-500/20 flex items-center justify-between">
               <span>✔ 100% Full IP Handover</span>
-              <span className="text-emerald-700 font-bold">Day 1</span>
+              <span className="text-emerald-700 font-semibold">Day 1</span>
             </div>
           </div>
         </div>
@@ -431,8 +456,12 @@ function SystemMigrationMockup() {
 
       {/* Migration Progress Indicator */}
       <div className="mt-3.5 pt-3 border-t border-black/[0.06] flex items-center justify-between text-[10px] font-mono">
-        <span className="text-neutral-500">Fixed-Scope Modernization Roadmap</span>
-        <span className="text-amber-800 font-bold">Zero Downtime Handover</span>
+        <span className="text-neutral-500">
+          Fixed-Scope Modernization Roadmap
+        </span>
+        <span className="text-amber-800 font-semibold">
+          Zero Downtime Handover
+        </span>
       </div>
     </div>
   );
@@ -465,44 +494,42 @@ export function ServiceModuleCard({ module }: ServiceModuleCardProps) {
       whileInView="visible"
       viewport={{ once: true, amount: 0.15 }}
       id={module.id}
-      className="p-6 sm:p-9 rounded-3xl bg-gradient-to-br from-[#FFFDF9] via-[#FAF3EB] to-[#F2E7DC] text-[#141312] border border-[#E6DACD] ring-1 ring-inset ring-white/95 shadow-[0_12px_36px_-6px_rgba(35,28,24,0.06),0_1px_3px_rgba(0,0,0,0.02)] hover:border-amber-500/40 hover:shadow-[0_24px_50px_-10px_rgba(217,119,6,0.12)] transition-all duration-300 relative overflow-hidden group backdrop-blur-md"
-    >
-      {/* Top right subtle ambient warm glow */}
+      className="scroll-mt-32 p-6 sm:p-9 rounded-3xl bg-gradient-to-br from-[#FFFDF9] via-[#FAF3EB] to-[#F2E7DC] text-[#141312] border border-[#E6DACD] ring-1 ring-inset ring-white/95 shadow-[0_12px_36px_-6px_rgba(35,28,24,0.06)] hover:border-amber-500/40 transition-colors duration-200 relative overflow-hidden group">
+      {/* Subtle warm ambient glows */}
       <div className="pointer-events-none absolute -top-16 -right-16 w-80 h-80 rounded-full bg-gradient-to-br from-amber-300/20 via-orange-200/15 to-transparent blur-3xl" />
       <div className="pointer-events-none absolute -bottom-16 -left-16 w-64 h-64 rounded-full bg-gradient-to-tr from-amber-400/10 via-rose-200/10 to-transparent blur-2xl" />
 
-      {/* Top Banner Row: Module ID + Metric + Cost Advantage + High-Impact CTA */}
+      {/* Top Banner Row */}
       <div className="flex flex-wrap items-center justify-between gap-4 pb-5 mb-6 border-b border-black/[0.08] relative z-10">
         <div className="flex flex-wrap items-center gap-2.5">
-          <span className="text-xs font-mono font-semibold px-3 py-1 rounded-full bg-[#141312] text-white shadow-xs">
+          <span className="text-xs font-mono font-semibold px-3 py-1 rounded-full bg-[#141312] text-white">
             {module.tag}
           </span>
-          <span className="text-xs font-mono px-3 py-1 rounded-full bg-amber-500/15 border border-amber-600/25 text-amber-900 font-semibold">
+          <span className="text-xs font-mono px-3 py-1 rounded-full bg-amber-500/10 border border-amber-600/20 text-amber-900 font-medium">
             {module.metric}
           </span>
-          <span className="text-[11px] font-mono px-2.5 py-1 rounded-full bg-emerald-600/15 border border-emerald-600/25 text-emerald-900 font-medium hidden sm:inline-flex items-center gap-1">
+          <span className="text-xs font-mono px-2.5 py-1 rounded-full bg-emerald-600/10 border border-emerald-600/20 text-emerald-900 font-medium hidden sm:inline-flex items-center gap-1">
             <span>40-60% less than legacy agencies</span>
           </span>
         </div>
 
         <Link
           href="/contact"
-          className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-[#141312] hover:bg-amber-600 text-white text-xs font-mono font-semibold tracking-wider transition-all duration-200 shadow-md hover:shadow-amber-500/25 hover:scale-[1.02] active:scale-[0.98] group/btn shrink-0"
-        >
-          <span>BUILD WITH TELOS</span>
-          <ArrowRight className="w-3.5 h-3.5 text-amber-400 group-hover/btn:text-white group-hover/btn:translate-x-0.5 transition-all" />
+          className="inline-flex items-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-[#141312] hover:bg-amber-700 text-white text-xs font-mono font-semibold transition-colors duration-200 group/btn shrink-0">
+          <span>Build with Telos</span>
+          <ArrowRight className="w-3.5 h-3.5 text-amber-400 group-hover/btn:text-white group-hover/btn:translate-x-0.5 transition-transform" />
         </Link>
       </div>
 
-      {/* Flexible Grid: Left content auto-flows, Right mockup has natural proportional height */}
+      {/* Flexible Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center relative z-10">
-        {/* Left Column: Title, Subtitle, Tech badges & Concise capabilities checklist */}
+        {/* Left Column */}
         <div className="lg:col-span-6 space-y-4">
           <div>
-            <h2 className="text-2xl sm:text-3xl font-bold text-[#141312] tracking-tight">
+            <h2 className="text-2xl sm:text-3xl font-semibold text-[#141312] tracking-tight">
               {module.title}
             </h2>
-            <p className="mt-1.5 text-sm font-semibold text-amber-800 leading-snug">
+            <p className="mt-1.5 text-sm font-medium text-amber-800 leading-snug">
               {module.subtitle}
             </p>
           </div>
@@ -513,15 +540,14 @@ export function ServiceModuleCard({ module }: ServiceModuleCardProps) {
 
           {/* Target Stack Chips */}
           <div className="pt-1">
-            <div className="text-[11px] font-mono text-[#7A6F66] uppercase tracking-wider mb-2 font-medium">
+            <div className="text-xs font-mono text-[#7A6F66] mb-2 font-medium">
               Target Stack
             </div>
             <div className="flex flex-wrap gap-1.5">
               {module.techStack.map((tech) => (
                 <span
                   key={tech}
-                  className="text-xs font-mono px-2.5 py-0.5 rounded-md bg-white/80 border border-black/[0.08] text-[#141312] font-medium shadow-2xs"
-                >
+                  className="text-xs font-mono px-2.5 py-0.5 rounded-md bg-[#FAF8F5] border border-black/[0.08] text-[#141312] font-medium">
                   {tech}
                 </span>
               ))}
@@ -531,7 +557,9 @@ export function ServiceModuleCard({ module }: ServiceModuleCardProps) {
           {/* Compact Highlights Checklist */}
           <div className="pt-2 border-t border-black/[0.06] grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
             {module.capabilities.slice(0, 4).map((cap) => (
-              <div key={cap.label} className="flex items-center gap-2 text-[#2A2522]">
+              <div
+                key={cap.label}
+                className="flex items-center gap-2 text-[#2A2522]">
                 <span className="w-4 h-4 rounded-full bg-amber-500/20 text-amber-900 flex items-center justify-center shrink-0">
                   <Check className="w-2.5 h-2.5 stroke-[2.5]" />
                 </span>
