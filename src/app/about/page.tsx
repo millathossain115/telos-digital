@@ -46,14 +46,14 @@ export default function AboutPage() {
             animate="visible"
             className="max-w-4xl mx-auto text-center"
           >
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-black/[0.08] text-amber-800 text-xs font-mono uppercase tracking-wider mb-6 shadow-2xs">
-              <span className="w-1.5 h-1.5 rounded-full bg-amber-500 animate-pulse" />
-              <span>Agency Manifesto // Why We Exist</span>
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/90 border border-black/[0.08] text-amber-800 text-xs font-mono mb-6 shadow-2xs">
+              <span className="w-1.5 h-1.5 rounded-full bg-amber-600" />
+              <span>Agency Manifesto · Why We Exist</span>
             </div>
 
-            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-[#141312] leading-[1.08] text-balance">
+            <h1 className="text-4xl sm:text-6xl lg:text-7xl font-semibold tracking-tight text-[#141312] leading-[1.08] text-balance">
               Architectural discipline over{" "}
-              <span className="italic font-serif font-light text-amber-700 underline decoration-amber-500/40 decoration-wavy underline-offset-8">
+              <span className="italic font-serif font-normal text-amber-700">
                 commodity headcount
               </span>
               .
@@ -64,19 +64,19 @@ export default function AboutPage() {
             </p>
 
             {/* Direct Dual Action Row */}
-            <div className="mt-9 flex flex-col sm:flex-row items-center justify-center gap-3.5">
+            <div className="mt-9 grid grid-cols-2 sm:flex items-center justify-center gap-2.5 sm:gap-3.5 max-w-md sm:max-w-none mx-auto">
               <Link
                 href="/work"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#141210] text-white font-mono text-xs font-semibold tracking-wider hover:bg-amber-600 transition-all shadow-md active:scale-95"
+                className="inline-flex items-center justify-center gap-2 px-3.5 py-3 sm:px-6 sm:py-3.5 rounded-xl bg-[#141210] text-white font-mono text-xs font-semibold hover:bg-amber-700 transition-colors shadow-sm whitespace-nowrap"
               >
-                <span>EXPLORE PRODUCTION WORK</span>
-                <ArrowUpRight className="w-4 h-4" />
+                <span>Explore Work</span>
+                <ArrowUpRight className="w-4 h-4 shrink-0" />
               </Link>
               <Link
                 href="/process"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/80 hover:bg-white text-[#141312] font-mono text-xs font-semibold tracking-wider transition-all border border-black/[0.08] shadow-2xs hover:border-amber-500/30"
+                className="inline-flex items-center justify-center gap-2 px-3.5 py-3 sm:px-6 sm:py-3.5 rounded-xl bg-white/85 hover:bg-white text-[#141312] font-mono text-xs font-semibold transition-colors border border-black/[0.08] hover:border-amber-500/40 whitespace-nowrap"
               >
-                <span>HOW WE DELIVER</span>
+                <span>How We Deliver</span>
               </Link>
             </div>
           </motion.section>
@@ -94,10 +94,10 @@ export default function AboutPage() {
           >
             <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 pb-5 border-b border-[#C8BCAC]">
               <div>
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-amber-800 text-xs font-mono uppercase tracking-wider mb-3 font-semibold">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/25 text-amber-800 text-xs font-mono mb-3 font-medium">
                   The Telos Standard
                 </div>
-                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#141312] tracking-tight">
+                <h2 className="text-3xl sm:text-4xl lg:text-5xl font-semibold text-[#141312] tracking-tight">
                   How we operate differently
                 </h2>
               </div>
@@ -129,7 +129,10 @@ export default function AboutPage() {
           title={
             <>
               Ready to build <br />
-              <span className="text-amber-200">without compromise?</span>
+              <em className="font-serif italic font-normal text-transparent bg-clip-text bg-gradient-to-r from-amber-100 via-amber-300 to-amber-500">
+                without compromise
+              </em>
+              ?
             </>
           }
           subtitle="Schedule a 15-minute consultation to review your technical roadmap with our principal engineer."
