@@ -35,74 +35,74 @@ function LaptopMonitorMockup() {
         </div>
 
         {/* Display Screen */}
-        <div className="rounded-lg bg-white overflow-hidden border border-black/10 text-neutral-800">
+        <div className="rounded-lg bg-white overflow-hidden border border-black/10 text-neutral-800 aspect-[16/10] sm:aspect-auto flex flex-col">
           {/* Browser Chrome Header */}
-          <div className="flex items-center justify-between px-3 py-1.5 bg-[#F6F2EC] border-b border-black/[0.08]">
-            <div className="flex items-center gap-1.5">
-              <span className="w-2 h-2 rounded-full bg-[#E8735C]" />
-              <span className="w-2 h-2 rounded-full bg-[#E5AC42]" />
-              <span className="w-2 h-2 rounded-full bg-[#5FB875]" />
+          <div className="flex items-center justify-between gap-2 px-2.5 sm:px-3 py-1 sm:py-1.5 bg-[#F6F2EC] border-b border-black/[0.08] shrink-0">
+            <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
+              <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#E8735C]" />
+              <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#E5AC42]" />
+              <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-[#5FB875]" />
             </div>
-            <div className="flex items-center gap-1.5 px-3 py-0.5 rounded-md bg-white border border-black/[0.06] text-[9px] font-mono text-neutral-500 w-48 justify-center">
-              <Lock className="w-2.5 h-2.5 text-emerald-600" />
+            <div className="flex items-center gap-1 px-2 sm:px-3 py-0.5 rounded-md bg-white border border-black/[0.06] text-[8px] sm:text-[9px] font-mono text-neutral-500 min-w-0 flex-1 max-w-44 sm:max-w-48 justify-center">
+              <Lock className="w-2.5 h-2.5 text-emerald-600 shrink-0" />
               <span className="truncate">cloud.telos.sh/dashboard</span>
             </div>
-            <span className="text-[9px] font-mono font-bold text-emerald-700 bg-emerald-500/10 px-1.5 py-0.5 rounded">
+            <span className="text-[8px] sm:text-[9px] font-mono font-semibold text-emerald-700 bg-emerald-500/10 px-1.5 py-0.5 rounded whitespace-nowrap shrink-0">
               P95: 38ms
             </span>
           </div>
 
           {/* SaaS Interface Inside Laptop */}
-          <div className="p-3 sm:p-4 space-y-3 bg-[#FAF8F5]">
+          <div className="p-2 sm:p-4 space-y-2 sm:space-y-3 bg-[#FAF8F5] flex-1 flex flex-col justify-between">
             {/* Top Metric Cards Row */}
-            <div className="grid grid-cols-3 gap-2">
-              <div className="p-2 rounded-lg bg-white border border-black/[0.05]">
-                <span className="text-[8px] font-mono text-neutral-400 block uppercase">
+            <div className="grid grid-cols-3 gap-1.5 sm:gap-2">
+              <div className="p-1.5 sm:p-2 rounded-lg bg-white border border-black/[0.05] min-w-0">
+                <span className="text-[7px] sm:text-[8px] font-mono text-neutral-400 block uppercase truncate">
                   Realtime MRR
                 </span>
-                <div className="text-[11px] font-mono font-semibold text-neutral-900 mt-0.5 tabular-nums">
+                <div className="text-[10px] sm:text-[11px] font-mono font-semibold text-neutral-900 mt-0.5 tabular-nums truncate">
                   $48,200
                 </div>
-                <span className="text-[8px] font-mono text-emerald-600 mt-0.5 block font-medium">
+                <span className="hidden sm:block text-[8px] font-mono text-emerald-600 mt-0.5 font-medium">
                   +32.4%
                 </span>
               </div>
-              <div className="p-2 rounded-lg bg-white border border-black/[0.05]">
-                <span className="text-[8px] font-mono text-neutral-400 block uppercase">
+              <div className="p-1.5 sm:p-2 rounded-lg bg-white border border-black/[0.05] min-w-0">
+                <span className="text-[7px] sm:text-[8px] font-mono text-neutral-400 block uppercase truncate">
                   Active Tenants
                 </span>
-                <div className="text-[11px] font-mono font-semibold text-neutral-900 mt-0.5 tabular-nums">
+                <div className="text-[10px] sm:text-[11px] font-mono font-semibold text-neutral-900 mt-0.5 tabular-nums truncate">
                   14,280
                 </div>
-                <span className="text-[8px] font-mono text-neutral-400">
+                <span className="hidden sm:block text-[8px] font-mono text-neutral-400 truncate">
                   PostgreSQL Strict
                 </span>
               </div>
-              <div className="p-2 rounded-lg bg-white border border-black/[0.05]">
-                <span className="text-[8px] font-mono text-neutral-400 block uppercase">
+              <div className="p-1.5 sm:p-2 rounded-lg bg-white border border-black/[0.05] min-w-0">
+                <span className="text-[7px] sm:text-[8px] font-mono text-neutral-400 block uppercase truncate">
                   Edge Sync
                 </span>
-                <div className="text-[11px] font-mono font-semibold text-emerald-600 mt-0.5">
+                <div className="text-[10px] sm:text-[11px] font-mono font-semibold text-emerald-600 mt-0.5 truncate">
                   100% OK
                 </div>
-                <span className="text-[8px] font-mono text-neutral-400">
+                <span className="hidden sm:block text-[8px] font-mono text-neutral-400 truncate">
                   Zero Throttling
                 </span>
               </div>
             </div>
 
             {/* Vector Telemetry Line Chart */}
-            <div className="p-2.5 rounded-xl bg-white border border-black/[0.05]">
-              <div className="flex items-center justify-between mb-1.5">
-                <span className="text-[9px] font-mono font-medium text-neutral-600">
+            <div className="p-2 sm:p-2.5 rounded-xl bg-white border border-black/[0.05]">
+              <div className="flex items-center justify-between mb-1 sm:mb-1.5">
+                <span className="text-[8px] sm:text-[9px] font-mono font-medium text-neutral-600">
                   Throughput Velocity
                 </span>
-                <span className="text-[8px] font-mono text-amber-800 bg-amber-500/10 px-1.5 py-0.5 rounded font-medium">
+                <span className="text-[7px] sm:text-[8px] font-mono text-amber-800 bg-amber-500/10 px-1.5 py-0.5 rounded font-medium">
                   Live Stream
                 </span>
               </div>
               <svg
-                className="w-full h-14 overflow-visible"
+                className="w-full h-10 sm:h-14 overflow-visible"
                 viewBox="0 0 300 55"
                 fill="none">
                 <path

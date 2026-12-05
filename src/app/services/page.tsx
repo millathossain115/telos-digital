@@ -77,16 +77,17 @@ export default function ServicesPage() {
 
               {/* Action Buttons & Trust Line */}
               <div className="pt-1 space-y-3">
-                <div className="flex flex-wrap items-center gap-3.5">
+                <div className="grid grid-cols-2 sm:flex sm:flex-wrap items-center gap-2.5 sm:gap-3.5">
                   <Link
                     href="/contact"
-                    className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-[#141312] hover:bg-amber-700 text-white font-semibold text-sm shadow-sm transition-colors duration-200 group">
-                    <span>Book Technical Consult</span>
-                    <ArrowRight className="w-4 h-4 text-amber-400 group-hover:text-white transition-colors" />
+                    className="inline-flex items-center justify-center gap-2 px-3 py-3 sm:px-6 sm:py-3.5 rounded-xl bg-[#141312] hover:bg-amber-700 text-white font-semibold text-xs sm:text-sm shadow-sm transition-colors duration-200 group whitespace-nowrap">
+                    <span className="sm:hidden">Book Consult</span>
+                    <span className="hidden sm:inline">Book Technical Consult</span>
+                    <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-amber-400 group-hover:text-white transition-colors shrink-0" />
                   </Link>
                   <a
                     href="#engagement"
-                    className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white border border-black/[0.08] hover:border-amber-500/40 hover:text-amber-800 text-[#141312] text-sm font-semibold transition-colors duration-200">
+                    className="inline-flex items-center justify-center gap-2 px-3 py-3 sm:px-5 sm:py-3.5 rounded-xl bg-white border border-black/[0.08] hover:border-amber-500/40 hover:text-amber-800 text-[#141312] text-xs sm:text-sm font-semibold transition-colors duration-200 whitespace-nowrap">
                     <span>Compare Models</span>
                   </a>
                 </div>
@@ -102,7 +103,7 @@ export default function ServicesPage() {
               {/* Compact Section Jump Links */}
               <nav
                 aria-label="Service capabilities"
-                className="pt-3 flex flex-wrap items-center gap-2">
+                className="hidden md:flex pt-3 flex-wrap items-center gap-2">
                 {[
                   { label: "Web & SaaS", href: "#web-saas" },
                   { label: "Mobile", href: "#mobile" },
@@ -120,125 +121,84 @@ export default function ServicesPage() {
               </nav>
             </div>
 
-            {/* Right: Vector Architecture Topology Diagram */}
+            {/* Right: Clean Architectural Topology Card */}
             <div className="lg:col-span-5 relative">
               <div className="p-6 sm:p-7 rounded-3xl bg-gradient-to-br from-[#FFFDF9] via-[#FAF3EB] to-[#F2E7DC] text-[#141312] border border-[#E6DACD] ring-1 ring-inset ring-white/95 shadow-[0_20px_50px_rgba(35,28,24,0.08)] relative overflow-hidden">
                 {/* Header */}
-                <div className="flex items-center justify-between pb-3.5 border-b border-black/[0.08] mb-4">
+                <div className="flex items-center justify-between pb-4 border-b border-black/[0.07] mb-5">
                   <div className="flex items-center gap-2">
                     <span className="w-2 h-2 rounded-full bg-emerald-500" />
                     <span className="text-xs font-mono font-semibold text-neutral-800">
                       Live Architecture Topology
                     </span>
                   </div>
-                  <span className="text-xs font-mono font-medium text-emerald-800 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded-full">
-                    Telemetry 38ms
+                  <span className="text-xs font-mono tabular-nums text-neutral-600">
+                    38ms telemetry
                   </span>
                 </div>
 
-                {/* Vector Visual Network Nodes */}
-                <div className="space-y-3 relative">
-                  {/* Node 1: Multi-Client */}
-                  <div className="p-3 rounded-2xl bg-[#FAF8F5] border border-black/[0.06] flex items-center justify-between">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-8 h-8 rounded-xl bg-amber-500/10 border border-amber-500/25 flex items-center justify-center text-amber-800">
-                        <Smartphone className="w-4 h-4" />
-                      </div>
-                      <div>
-                        <span className="text-xs font-semibold text-neutral-900 block">
-                          Client Layer
-                        </span>
-                        <span className="text-xs font-mono text-neutral-500">
-                          Next.js 16 Web · Expo 52 iOS/Android
-                        </span>
-                      </div>
-                    </div>
-                    <span className="text-xs font-mono text-emerald-800 bg-emerald-500/10 px-2 py-0.5 rounded font-medium shrink-0">
-                      120Hz
-                    </span>
-                  </div>
+                {/* Vertical Architectural Rail + 3 Layers */}
+                <div className="relative pl-6 space-y-3">
+                  <div
+                    aria-hidden="true"
+                    className="absolute left-[7px] top-5 bottom-5 w-px bg-gradient-to-b from-amber-600/50 via-[#CBBBA8] to-emerald-600/50"
+                  />
 
-                  {/* SVG Connecting Flow Lines */}
-                  <div className="h-6 flex justify-center items-center relative">
-                    <svg
-                      className="h-full w-32 overflow-visible"
-                      viewBox="0 0 100 24"
-                      fill="none">
-                      <line
-                        x1="50"
-                        y1="0"
-                        x2="50"
-                        y2="24"
-                        stroke="#D8C9B9"
-                        strokeWidth="2"
-                        strokeDasharray="3 3"
-                      />
-                      <circle cx="50" cy="12" r="2.5" fill="#B8860B" />
-                    </svg>
-                  </div>
-
-                  {/* Node 2: Edge Router & Microservices */}
-                  <div className="p-3 rounded-2xl bg-[#FAF8F5] border border-amber-500/35 flex items-center justify-between">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-8 h-8 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-900">
-                        <Server className="w-4 h-4" />
+                  {[
+                    {
+                      icon: Smartphone,
+                      title: "Client Layer",
+                      stack: "Next.js 16 · Expo 52",
+                      metric: "120Hz",
+                      dotClass: "bg-amber-600 ring-amber-500/20",
+                    },
+                    {
+                      icon: Server,
+                      title: "Edge Routing & Auth",
+                      stack: "Passkeys · Zod Contracts",
+                      metric: "P95 < 40ms",
+                      dotClass: "bg-[#141312] ring-black/10",
+                    },
+                    {
+                      icon: Database,
+                      title: "Data Persistence",
+                      stack: "PostgreSQL · Redis",
+                      metric: "Multi-Tenant",
+                      dotClass: "bg-emerald-600 ring-emerald-500/20",
+                    },
+                  ].map((node) => {
+                    const NodeIcon = node.icon;
+                    return (
+                      <div key={node.title} className="relative">
+                        <span
+                          aria-hidden="true"
+                          className={`absolute -left-6 top-1/2 -translate-y-1/2 w-3.5 h-3.5 rounded-full border-2 border-[#FAF5EE] ring-4 ${node.dotClass}`}
+                        />
+                        <div className="px-3.5 py-3 rounded-2xl bg-white/80 border border-black/[0.05] flex items-center justify-between gap-3">
+                          <div className="flex items-center gap-3 min-w-0">
+                            <div className="w-8 h-8 rounded-xl bg-[#FAF8F5] border border-black/[0.06] flex items-center justify-center text-[#141312] shrink-0">
+                              <NodeIcon className="w-4 h-4 text-amber-800" />
+                            </div>
+                            <div className="min-w-0">
+                              <span className="text-xs font-semibold text-[#141312] block truncate">
+                                {node.title}
+                              </span>
+                              <span className="text-xs font-mono text-neutral-500 block truncate">
+                                {node.stack}
+                              </span>
+                            </div>
+                          </div>
+                          <span className="text-xs font-mono tabular-nums text-neutral-700 shrink-0">
+                            {node.metric}
+                          </span>
+                        </div>
                       </div>
-                      <div>
-                        <span className="text-xs font-semibold text-neutral-900 block">
-                          Edge Routing &amp; Auth Gate
-                        </span>
-                        <span className="text-xs font-mono text-neutral-500">
-                          WebAuthn Passkeys · Zod Contracts
-                        </span>
-                      </div>
-                    </div>
-                    <span className="text-xs font-mono text-amber-900 bg-amber-500/15 px-2 py-0.5 rounded font-medium shrink-0">
-                      P95 &lt; 40ms
-                    </span>
-                  </div>
-
-                  {/* SVG Connecting Flow Lines */}
-                  <div className="h-6 flex justify-center items-center relative">
-                    <svg
-                      className="h-full w-32 overflow-visible"
-                      viewBox="0 0 100 24"
-                      fill="none">
-                      <line
-                        x1="50"
-                        y1="0"
-                        x2="50"
-                        y2="24"
-                        stroke="#D8C9B9"
-                        strokeWidth="2"
-                        strokeDasharray="3 3"
-                      />
-                      <circle cx="50" cy="12" r="2.5" fill="#10B981" />
-                    </svg>
-                  </div>
-
-                  {/* Node 3: Persistence Database */}
-                  <div className="p-3 rounded-2xl bg-[#FAF8F5] border border-black/[0.06] flex items-center justify-between">
-                    <div className="flex items-center gap-2.5">
-                      <div className="w-8 h-8 rounded-xl bg-emerald-500/10 border border-emerald-500/25 flex items-center justify-center text-emerald-800">
-                        <Database className="w-4 h-4" />
-                      </div>
-                      <div>
-                        <span className="text-xs font-semibold text-neutral-900 block">
-                          Data Persistence
-                        </span>
-                        <span className="text-xs font-mono text-neutral-500">
-                          PostgreSQL Strict · TimescaleDB · Redis
-                        </span>
-                      </div>
-                    </div>
-                    <span className="text-xs font-mono text-emerald-800 bg-emerald-500/10 px-2 py-0.5 rounded font-medium shrink-0">
-                      Multi-Tenant
-                    </span>
-                  </div>
+                    );
+                  })}
                 </div>
 
                 {/* Footer spec tag */}
-                <div className="mt-4 pt-3.5 border-t border-black/[0.08] flex items-center justify-between text-xs font-mono text-neutral-500">
+                <div className="mt-5 pt-3.5 border-t border-black/[0.07] flex items-center justify-between text-xs font-mono text-neutral-500">
                   <span>Zero Single Point of Failure</span>
                   <span className="text-amber-800 font-semibold">
                     Continuous CI/CD
