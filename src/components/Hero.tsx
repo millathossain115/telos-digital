@@ -3,28 +3,28 @@
 import { useState, useEffect } from "react";
 import { motion, type Variants } from "framer-motion";
 import Link from "next/link";
-import Image from "next/image";
+import { HeroShowcase, type HeroSlideId } from "@/components/HeroShowcase";
 
-const HERO_SLIDES = [
+const HERO_SLIDES: { id: HeroSlideId; title: string; tag: string }[] = [
   {
-    title: "Next-Gen Enterprise Web Architecture",
-    tag: "Internal Tools & Cloud Platforms",
-    src: "/assets/Banner/hero-enterprise.webp",
+    id: "enterprise",
+    title: "Enterprise SaaS Telemetry & Cloud Control",
+    tag: "Web & Cloud Platforms",
   },
   {
-    title: "Editorial Beauty & Direct-to-Consumer",
-    tag: "E-Commerce Experience",
-    src: "/assets/Banner/hero-beauty.webp",
-  },
-  {
-    title: "High-Conversion Retail Storefront",
+    id: "commerce",
+    title: "High-Conversion Headless Storefront",
     tag: "Commerce Architecture",
-    src: "/assets/Banner/hero-ecommerce.webp",
   },
   {
-    title: "Dynamic Kinetic & Creative Stage",
-    tag: "Interactive Experience",
-    src: "/assets/Banner/hero-creative.webp",
+    id: "mobile",
+    title: "Cross-Platform iOS & Android Core",
+    tag: "Mobile Engineering",
+  },
+  {
+    id: "design",
+    title: "1:1 Figma-to-Tailwind Design System",
+    tag: "UI/UX & Tokens",
   },
 ];
 
@@ -51,7 +51,7 @@ export function Hero() {
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
-    }, 2800);
+    }, 3600);
     return () => clearInterval(timer);
   }, []);
 
@@ -139,9 +139,9 @@ export function Hero() {
             <div className="flex items-center gap-1.5">
               {HERO_SLIDES.map((slide, idx) => (
                 <button
-                  key={slide.src}
+                  key={slide.id}
                   onClick={() => setCurrentSlide(idx)}
-                  className={`h-2 transition-all duration-300 rounded-full ${
+                  className={`h-2 transition-[width,background-color] duration-300 rounded-full ${
                     idx === currentSlide
                       ? "w-7 bg-amber-400"
                       : "w-2 bg-white/30 hover:bg-white/60"
@@ -158,28 +158,18 @@ export function Hero() {
               const isActive = idx === currentSlide;
               return (
                 <motion.div
-                  key={slide.src}
+                  key={slide.id}
                   initial={false}
                   animate={{
                     opacity: isActive ? 1 : 0,
-                    scale: isActive ? 1 : 1.03,
                     zIndex: isActive ? 10 : 1,
                   }}
                   transition={{
-                    opacity: { duration: 0.5, ease: [0.25, 1, 0.5, 1] },
-                    scale: { duration: 0.7, ease: [0.25, 1, 0.5, 1] },
+                    opacity: { duration: 0.45, ease: [0.25, 1, 0.5, 1] },
                   }}
-                  style={{ willChange: "opacity, transform" }}
                   className="absolute inset-0 w-full h-full pointer-events-none"
                 >
-                  <Image
-                    src={slide.src}
-                    alt={slide.title}
-                    fill
-                    priority={idx === 0}
-                    sizes="(max-width: 768px) 100vw, (max-width: 1280px) 90vw, 1200px"
-                    className="object-cover object-top block"
-                  />
+                  <HeroShowcase slideId={slide.id} />
                 </motion.div>
               );
             })}
